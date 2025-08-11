@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.gradient-bg {
+  background: linear-gradient(135deg, #4338ca 0%, #6d28d9 100%);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #4338ca, #6d28d9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.pulse-custom {
+  animation: pulse-custom 2s infinite;
+}
+
+@keyframes pulse-custom {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
